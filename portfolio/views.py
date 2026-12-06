@@ -1,11 +1,60 @@
 
+import json
+import time
+import html
+import urllib.request
+import urllib.error
+
 from django.conf import settings
 from django.contrib import messages
-from django.core.mail import send_mail
 from django.shortcuts import render, redirect
 from django.views.decorators.http import require_POST
 
 from .models import ContactMessage
+
+
+def send_via_sendliberty(to_email, subject, message):
+    api_key = getattr(settings, "SENDLIBERTY_API_KEY", "")
+
+    if not api_key:
+        raise Exception("SENDLIBERTY_API_KEY is not configured.")
+
+    url = "https://sendliberty.com/api/send"
+
+    payload = {
+        "from": settings.DEFAULT_FROM_EMAIL,
+        "to": to_email,
+        "subject": subject,
+        "text": message,
+        "html": f"<pre>{html.escape(message)}</pre>",
+    }
+
+    request_data = json.dumps(payload).encode("utf-8")
+
+    req = urllib.request.Request(
+        url,
+        data=request_data,
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
+
+    try:
+        with urllib.request.urlopen(req, timeout=20) as response:
+            response_body = response.read().decode("utf-8")
+            print("SENDLIBERTY RESPONSE:", response_body)
+            return response.status
+
+    except urllib.error.HTTPError as e:
+        error_details = e.read().decode("utf-8", errors="replace")
+        raise Exception(
+            f"Sendliberty API error {e.code}: {error_details}"
+        )
+
+    except urllib.error.URLError as e:
+        raise Exception(f"Email connection error: {e.reason}")
 
 
 def home(request):
@@ -109,7 +158,8 @@ def contact(request):
 
     try:
         # Send notification email to portfolio owner
-        send_mail(
+        send_via_sendliberty(
+            to_email=receiver_email,
             subject=f"New portfolio message from {name}",
             message=(
                 f"You received a new message through your portfolio.\n\n"
@@ -118,13 +168,14 @@ def contact(request):
                 f"Subject: {subject or 'No subject'}\n\n"
                 f"Message:\n{message}"
             ),
-            from_email=settings.DEFAULT_FROM_EMAIL,
-            recipient_list=[receiver_email],
-            fail_silently=False,
         )
 
+        # Respect Gmail's sending rate limit
+        time.sleep(1.1)
+
         # Send confirmation email to visitor
-        send_mail(
+        send_via_sendliberty(
+            to_email=email,
             subject="Thank you for contacting me!",
             message=(
                 f"Hi {name},\n\n"
@@ -133,9 +184,6 @@ def contact(request):
                 "Best regards,\n"
                 "Jagan Goud"
             ),
-            from_email=settings.DEFAULT_FROM_EMAIL,
-            recipient_list=[email],
-            fail_silently=False,
         )
 
         messages.success(
@@ -152,4 +200,3 @@ def contact(request):
         )
 
     return redirect("/#contact")
-
