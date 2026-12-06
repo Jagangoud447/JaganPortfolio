@@ -1,0 +1,726 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of E. Jagan Goud, Python and Django Developer based in Hyderabad, India.">
+  <title>E. Jagan Goud | Python / Django Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- NAVIGATION -->
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#home">
+        <span class="brand-mark">J</span>
+        <span>portfolio<span class="accent">.</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="{% static 'files/resume.pdf' %}" target="_blank" rel="noopener">
+          Resume <i class="bi bi-arrow-up-right"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero section container" id="home">
+
+      <div class="hero-copy reveal">
+        <div class="availability">
+          <span class="pulse-dot"></span>
+          Open to opportunities
+        </div>
+
+        <p class="eyebrow">HELLO, I'M</p>
+
+        <h1>E. Jagan Goud<span class="accent">.</span></h1>
+
+        <h2 class="hero-role">
+          Python <span class="accent">/</span> Django Developer
+        </h2>
+
+        <p class="hero-description">
+          I am a B.Tech Information Technology student skilled in Python,
+          SQL and Django, with internship experience at Advorix.
+          I am passionate about software development and eager to learn
+          and grow professionally.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">
+            Explore projects <i class="bi bi-arrow-down-right"></i>
+          </a>
+
+          <a class="button button-ghost" href="{% static 'files/resume.pdf' %}" target="_blank" rel="noopener">
+            View resume <i class="bi bi-file-earmark-pdf"></i>
+          </a>
+        </div>
+
+        <div class="social-row">
+          <a href="https://github.com/Jagangoud447" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="bi bi-github"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/e-jagangoud-a52222318/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+
+          <a href="mailto:ejagangoud28@gmail.com" aria-label="Email">
+            <i class="bi bi-envelope"></i>
+          </a>
+
+          <span class="social-location">
+            <i class="bi bi-geo-alt"></i> Hyderabad, India
+          </span>
+        </div>
+      </div>
+
+      <!-- PROFILE CARD -->
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+
+        <div class="profile-card">
+          <div class="profile-top">
+            <span class="window-dot red"></span>
+            <span class="window-dot yellow"></span>
+            <span class="window-dot green"></span>
+            <span class="profile-label">developer.profile</span>
+          </div>
+
+          <div class="avatar-placeholder">
+            <img
+              src="{% static 'images/profile.webp' %}"
+              alt="E. Jagan Goud - Python and Django Developer"
+            >
+          </div>
+
+          <div class="profile-card-text">
+            <strong>E. Jagan Goud</strong>
+            <span>Python / Django Developer</span>
+          </div>
+
+          <div class="code-snippet">
+            <span class="code-purple">def</span>
+            <span class="code-blue">build</span>():<br>
+            &nbsp;&nbsp;<span class="code-green">return</span>
+            <span class="code-yellow">"ideas into reality"</span>
+          </div>
+        </div>
+
+        <div class="floating-chip chip-python">
+          <i class="bi bi-code-slash"></i> Python
+        </div>
+
+        <div class="floating-chip chip-django">
+          <i class="bi bi-server"></i> Django
+        </div>
+
+        <div class="floating-chip chip-sql">
+          <i class="bi bi-database"></i> SQL
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about">
+        <span></span> Scroll to explore
+      </a>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section container" id="about">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>
+          Curious mind.<br>
+          <span class="muted-heading">Practical builder.</span>
+        </h2>
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-text reveal">
+          <p class="lead">
+            I'm E. Jagan Goud, a final-year B.Tech Information Technology
+            student at Malla Reddy University.
+          </p>
+
+          <p>
+            I am skilled in Python, SQL and Django, with internship
+            experience at Advorix Technologies. I enjoy developing
+            applications and understanding how backend systems,
+            databases and APIs work together.
+          </p>
+
+          <p>
+            I have worked on projects including HungerLink, a food
+            rescue and redistribution platform, and HostelFix,
+            a hostel complaint management system.
+          </p>
+
+          <p>
+            I am passionate about software development, improving
+            my problem-solving skills and continuously learning
+            new technologies.
+          </p>
+
+          <a class="text-link" href="#contact">
+            Let's connect <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <strong data-count="2">02</strong>
+            <span>Featured projects</span>
+          </div>
+
+          <div class="stat-card">
+            <strong>3 mo</strong>
+            <span>Internship experience</span>
+          </div>
+
+          <div class="stat-card">
+            <strong>8.56</strong>
+            <span>B.Tech CGPA</span>
+          </div>
+
+          <div class="stat-card">
+            <strong>Python</strong>
+            <span>Primary language</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EXPERIENCE AND EDUCATION -->
+    <section class="section container" id="experience">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY JOURNEY</p>
+        <h2>Experience & <span class="muted-heading">education.</span></h2>
+      </div>
+
+      <div class="journey-grid">
+
+        <div class="journey-column reveal">
+          <h3><i class="bi bi-briefcase"></i> Experience</h3>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">February 2026 – May 2026</p>
+            <h4>Python Developer Intern</h4>
+            <p class="timeline-company">Advorix Technologies</p>
+            <p>Worked on Python development and backend-related tasks.</p>
+          </article>
+        </div>
+
+        <div class="journey-column reveal">
+          <h3><i class="bi bi-mortarboard"></i> Education</h3>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2023 – 2027</p>
+            <h4>Bachelor of Technology in Information Technology</h4>
+            <p class="timeline-company">Malla Reddy University</p>
+            <p>CGPA: 8.56 / 10</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2021 – 2023</p>
+            <h4>Intermediate</h4>
+            <p class="timeline-company">CV Raman Junior College</p>
+            <p>CGPA: 7.9 / 10</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <p class="timeline-date">2021</p>
+            <h4>SSC</h4>
+            <p class="timeline-company">MPHS Boyalagudem</p>
+            <p>CGPA: 10.0 / 10</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section container" id="skills">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Tools of the <span class="muted-heading">trade.</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card reveal">
+          <div class="skill-card-icon"><i class="bi bi-code-slash"></i></div>
+          <h3>Programming Languages</h3>
+          <div class="skill-tags">
+            <span>Python</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-icon"><i class="bi bi-server"></i></div>
+          <h3>Backend Development</h3>
+          <div class="skill-tags">
+            <span>Django</span>
+            <span>REST APIs</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-icon"><i class="bi bi-database"></i></div>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span>MySQL</span>
+            <span>SQL</span>
+            <span>DBMS</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-icon"><i class="bi bi-braces"></i></div>
+          <h3>Computer Science</h3>
+          <div class="skill-tags">
+            <span>DSA</span>
+            <span>OOP</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-icon"><i class="bi bi-window"></i></div>
+          <h3>Web Technologies</h3>
+          <div class="skill-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-icon"><i class="bi bi-tools"></i></div>
+          <h3>Libraries & Tools</h3>
+          <div class="skill-tags">
+            <span>NumPy</span>
+            <span>Pandas</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section container" id="projects">
+
+      <div class="section-heading section-heading-row reveal">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Things I've <span class="muted-heading">built.</span></h2>
+        </div>
+        <span class="section-count">01 — 02</span>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-1">
+            <span class="project-number">01</span>
+            <div class="project-symbol">
+              <i class="bi bi-recycle"></i>
+            </div>
+            <span class="project-type">Food Rescue Platform</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-title-row">
+              <h3>HungerLink</h3>
+              <div class="project-links">
+                <a href="https://github.com/Jagangoud447"
+                   target="_blank" rel="noopener"
+                   aria-label="GitHub profile">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <p>
+              A food rescue and redistribution platform connecting
+              food donors, farmers, volunteers and organizations
+              to support efficient food distribution.
+            </p>
+
+            <p>
+              Developed using Django, Python and MySQL,
+              with backend functionality and role-based access.
+            </p>
+
+            <div class="skill-tags">
+              <span>Python</span>
+              <span>Django</span>
+              <span>MySQL</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-2">
+            <span class="project-number">02</span>
+            <div class="project-symbol">
+              <i class="bi bi-house-check"></i>
+            </div>
+            <span class="project-type">Complaint Management</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-title-row">
+              <h3>HostelFix</h3>
+              <div class="project-links">
+                <a href="https://github.com/Jagangoud447"
+                   target="_blank" rel="noopener"
+                   aria-label="GitHub profile">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+
+            <p>
+              A hostel complaint management system designed
+              to help students register complaints and allow
+              maintenance staff to manage and resolve issues.
+            </p>
+
+            <p>
+              Includes complaint registration, management
+              and status tracking using Django and MySQL.
+            </p>
+
+            <div class="skill-tags">
+              <span>Python</span>
+              <span>Django</span>
+              <span>MySQL</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS -->
+    <section class="section container" id="certifications">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">MILESTONES</p>
+        <h2>Certifications & <span class="muted-heading">achievements.</span></h2>
+      </div>
+
+      <div class="cert-grid">
+
+        <article class="cert-card reveal">
+          <div class="cert-icon"><i class="bi bi-award"></i></div>
+          <div>
+            <h3>B2 English Certification</h3>
+            <p class="timeline-company">Cambridge</p>
+            <p>English language certification.</p>
+          </div>
+          <i class="bi bi-arrow-up-right cert-arrow"></i>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-icon"><i class="bi bi-bar-chart"></i></div>
+          <div>
+            <h3>Data Analyst</h3>
+            <p class="timeline-company">Deloitte</p>
+            <p>Data analytics certification.</p>
+          </div>
+          <i class="bi bi-arrow-up-right cert-arrow"></i>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-icon"><i class="bi bi-code-square"></i></div>
+          <div>
+            <h3>Web Development Internship Program</h3>
+            <p class="timeline-company">Heal Bharath and CodeElevate</p>
+          </div>
+          <i class="bi bi-arrow-up-right cert-arrow"></i>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- RESUME SECTION -->
+    <section class="section container" id="resume">
+
+      <div class="resume-panel reveal">
+        <div>
+          <p class="eyebrow">WANT THE FULL PICTURE?</p>
+
+          <h2>
+            Take a closer look<br>
+            at my <span class="accent">resume.</span>
+          </h2>
+
+          <p>
+            Explore my education, technical skills,
+            internship experience and projects.
+            View or download my latest resume.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary"
+               href="{% static 'files/resume.pdf' %}"
+               target="_blank" rel="noopener">
+              Preview resume <i class="bi bi-eye"></i>
+            </a>
+
+            <a class="button button-ghost"
+               href="{% static 'files/resume.pdf' %}"
+               download>
+              Download PDF <i class="bi bi-download"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="resume-art">
+          <i class="bi bi-file-earmark-person"></i>
+          <span>RESUME.PDF</span>
+          <div class="resume-lines">
+            <b></b><b></b><b></b><b></b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section container" id="contact">
+
+      <div class="section-heading reveal">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>
+          Let's make something<br>
+          <span class="muted-heading">meaningful.</span>
+        </h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-copy reveal">
+          <p>
+            I'm open to entry-level software development
+            opportunities, internships and conversations
+            about building useful software.
+            Feel free to get in touch.
+          </p>
+
+          <a class="contact-detail" href="mailto:ejagangoud28@gmail.com">
+            <i class="bi bi-envelope"></i>
+            <span>
+              <small>Email</small>
+              ejagangoud28@gmail.com
+            </span>
+          </a>
+
+          <a class="contact-detail" href="tel:+91630053985">
+            <i class="bi bi-telephone"></i>
+            <span>
+              <small>Phone</small>
+              +91 6300534985
+            </span>
+          </a>
+
+          <div class="contact-detail">
+            <i class="bi bi-geo-alt"></i>
+            <span>
+              <small>Location</small>
+              Hyderabad, India
+            </span>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/Jagangoud447"
+               target="_blank" rel="noopener"
+               aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/e-jagangoud-a52222318/"
+               target="_blank" rel="noopener"
+               aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" method="post" action="{% url 'contact' %}">
+          {% csrf_token %}
+
+          {% if messages %}
+            {% for message in messages %}
+              <div class="form-message {{ message.tags }}">
+                {{ message }}
+              </div>
+            {% endfor %}
+          {% endif %}
+
+          <div class="form-row">
+            <label>
+              Your name
+              <input name="name" type="text"
+                     placeholder="Enter your name"
+                     maxlength="120" required>
+            </label>
+
+            <label>
+              Email address
+              <input name="email" type="email"
+                     placeholder="you@example.com" required>
+            </label>
+          </div>
+
+          <label>
+            Subject
+            <input name="subject" type="text"
+                   placeholder="What would you like to discuss?"
+                   maxlength="180">
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="5"
+                      placeholder="Tell me a little about it..."
+                      maxlength="5000" required></textarea>
+          </label>
+
+          <button class="button button-primary submit-button" type="submit">
+            Send message <i class="bi bi-send"></i>
+          </button>
+
+          <p class="form-note">
+            Your message is saved in the portfolio database.
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <a class="brand" href="#home">
+        <span class="brand-mark">J</span>
+        <span>portfolio<span class="accent">.</span></span>
+      </a>
+
+      <p>
+        Designed & built with curiosity.
+        © <span id="year"></span> E. Jagan Goud
+      </p>
+
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+
+  <!-- CHATBOT -->
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open portfolio assistant">
+    <i class="bi bi-chat-dots"></i>
+    <span class="chat-ping"></span>
+  </button>
+
+  <section class="chat-panel" id="chatPanel"
+           aria-label="Recruiter FAQ assistant"
+           aria-hidden="true">
+
+    <div class="chat-header">
+      <div class="chat-avatar">
+        <i class="bi bi-robot"></i>
+      </div>
+
+      <div>
+        <strong>Portfolio Assistant</strong>
+        <small><span class="pulse-dot"></span> Here to help</small>
+      </div>
+
+      <button id="chatClose" aria-label="Close chatbot">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+      <div class="bot-message">
+        Hi! I'm Jagan's portfolio assistant.
+        Ask me about his Python and Django skills,
+        projects, education, internship experience
+        or contact information.
+      </div>
+
+      <div class="quick-questions">
+        <button data-question="What skills does Jagan have?">Skills</button>
+        <button data-question="Tell me about HungerLink and HostelFix.">Projects</button>
+        <button data-question="What experience does Jagan have?">Experience</button>
+        <button data-question="How can I contact Jagan?">Contact</button>
+      </div>
+    </div>
+
+    <form class="chat-input" id="chatForm">
+      <input id="chatInput" type="text"
+             placeholder="Ask a question..."
+             autocomplete="off">
+      <button aria-label="Send message">
+        <i class="bi bi-send-fill"></i>
+      </button>
+    </form>
+
+  </section>
+
+  <script src="{% static 'js/main.js' %}"></script>
+
+</body>
+</html>

@@ -1,0 +1,4 @@
+Django>=5.2,<5.3
+python-dotenv>=1.0
+# Optional MySQL driver (install if you switch from SQLite):
+# mysqlclient>=2.2
